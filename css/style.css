@@ -1,0 +1,78 @@
+body {
+  background: #111;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 1440px;
+  height: 926px;
+  angle: 0 deg;
+  opacity: 1;
+}
+.hero {
+  height: 144px;
+  width: 370px;
+  left: 258px;
+  top: 191px;
+  position: absolute;
+}
+
+.hero-text {
+  white-space: unset;
+  width: 449px;
+  height: 324px;
+}
+
+.hero-text h1 {
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 100%;
+  margin: 0;
+}
+p {
+  font-size: 16px;
+  color: #ccc;
+  margin: 24px 0 32px;
+  line-height: 1.5;
+}
+.btn {
+  background: #fff;
+  color: #111;
+  border: none;
+  padding: 12px 32px;
+  border-radius: 40px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn:hover {
+  background: #f3f3f3;
+}
+.red {
+  background: linear-gradient(90deg, #ff5f6d, #ffc371);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.blue {
+  background: linear-gradient(90deg, #36d1dc, #5b86e5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.green {
+  background: linear-gradient(90deg, #11998e, #38ef7d);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+img {
+  position: absolute;
+  right: 50px;
+  width: 742px;
+  height: 792px;
+  angle: 0 deg;
+  opacity: 1;
+  top: 67px;
+  left: 634px;
+  gap: 18px;
+}
